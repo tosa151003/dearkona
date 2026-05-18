@@ -1,0 +1,8 @@
+{
+  "name": "For Kona Habiba",
+  "description": "A deeply aesthetic, emotional, and cinematic romantic music webpage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
